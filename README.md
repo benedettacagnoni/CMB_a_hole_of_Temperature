@@ -2,6 +2,6 @@
 This repository is a little fun game you where you can transform any photo of yours in a CMB map with the real data
 
 
- <img src="CHI.jpeg" width="400"  >   <img src="cmb_CHI.png" width="350"> 
+ <img src="CHI.jpeg" width="420"  >   <img src="cmb_CHI.png" width="390"> 
 
 
